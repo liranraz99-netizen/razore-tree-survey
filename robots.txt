@@ -12,5 +12,5 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-tree-survey/sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-tree-survey/image-sitemap.xml
+Sitemap: https://seker-etzim.com/sitemap.xml
+Sitemap: https://seker-etzim.com/image-sitemap.xml
